@@ -1,0 +1,21 @@
+{
+  "repo_name": "git-sandbox-cli",
+  "repo_url": "https://github.com/mahircik003/git-sandbox-cli",
+  "created_date": "2026-03-10",
+  "project_description": "A CLI tool that instantly spins up an ephemeral copy of your current Git repository in a temporary directory using git worktrees. It automatically mirrors your current state, installs dependencies, drops you into an isolated shell, and deletes the entire sandbox upon exit without touching your main working directory.",
+  "tech_stack": [
+    "TypeScript",
+    "Node.js"
+  ],
+  "current_phase": "initial scaffold",
+  "maturity_level": "early",
+  "completed_milestones": [],
+  "planned_next_steps": [
+    "flesh out core functionality",
+    "add README with usage instructions",
+    "add basic tests"
+  ],
+  "session_log": [],
+  "open_questions": [],
+  "decisions_log": []
+}

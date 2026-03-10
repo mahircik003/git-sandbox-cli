@@ -1,0 +1,27 @@
+{
+  "name": "git-sandbox-cli",
+  "version": "0.1.0",
+  "description": "Instant, disposable Git environments for safe experimentation",
+  "main": "dist/index.js",
+  "bin": {
+    "git-sandbox": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "git",
+    "sandbox",
+    "cli",
+    "worktree",
+    "ephemeral"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.2.2"
+  }
+}

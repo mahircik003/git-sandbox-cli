@@ -1,0 +1,92 @@
+{
+  "project": {
+    "name": "git-sandbox-cli",
+    "purpose": "A CLI tool that instantly spins up an ephemeral copy of your current Git repository in a temporary directory using git worktrees. It automatically mirrors your current state, installs dependencies, drops you into an isolated shell, and deletes the entire sandbox upon exit without touching your main working directory.",
+    "tech_stack": [
+      "TypeScript",
+      "Node.js"
+    ],
+    "roadmap": [
+      {
+        "phase": 1,
+        "title": "Project Initialization & CLI Scaffolding",
+        "description": "Set up the Node.js project with TypeScript, configure linting/formatting, establish the project architecture, and implement basic CLI argument parsing using a library like Commander or Yargs.",
+        "status": "in-progress"
+      },
+      {
+        "phase": 2,
+        "title": "Core Git Worktree Management",
+        "description": "Implement the core logic to detect the current Git repository, generate a secure temporary directory, and execute 'git worktree add' to create an isolated branch/tree without duplicating the entire .git folder.",
+        "status": "not-started"
+      },
+      {
+        "phase": 3,
+        "title": "State Mirroring & Working Tree Synchronization",
+        "description": "Develop functionality to safely copy uncommitted changes and untracked files from the original repository to the sandbox, respecting .gitignore rules to ensure the sandbox precisely matches the user's current working state.",
+        "status": "not-started"
+      },
+      {
+        "phase": 4,
+        "title": "Automated Dependency Management",
+        "description": "Add logic to detect the project's package manager (npm, yarn, pnpm, bun) based on lockfiles, and automatically execute the appropriate install command in the temporary directory to prepare the environment.",
+        "status": "not-started"
+      },
+      {
+        "phase": 5,
+        "title": "Interactive Shell Isolation",
+        "description": "Create a seamless developer experience by detecting the user's default shell (bash, zsh, fish) and spawning an interactive child process (TTY) dropped directly into the temporary sandbox directory.",
+        "status": "not-started"
+      },
+      {
+        "phase": 6,
+        "title": "Lifecycle Teardown & Cleanup",
+        "description": "Implement robust exit hooks and signal handlers (SIGINT, SIGTERM) to ensure the temporary directory is securely deleted and 'git worktree prune/remove' is executed when the isolated shell exits, leaving no orphaned files.",
+        "status": "not-started"
+      },
+      {
+        "phase": 7,
+        "title": "Testing, Polish & Open-Source Distribution",
+        "description": "Write comprehensive unit and integration tests, finalize cross-platform compatibility (Windows/macOS/Linux), set up GitHub Actions for CI/CD, write the README, and configure the npm publishing pipeline.",
+        "status": "not-started"
+      }
+    ],
+    "current_phase": 1
+  },
+  "files": {
+    ".gitignore": {
+      "type": "non-python",
+      "extension": "",
+      "size_bytes": 198,
+      "description": "",
+      "purpose": "Specifies intentionally untracked files and directories that Git should ignore, such as dependencies, build outputs, logs, and OS-specific files."
+    },
+    "package.json": {
+      "type": "non-python",
+      "extension": ".json",
+      "size_bytes": 552,
+      "description": "",
+      "purpose": "Defines the Node.js project metadata, executable binary entry points, npm scripts, and development dependencies for the CLI tool."
+    },
+    "README.md": {
+      "type": "non-python",
+      "extension": ".md",
+      "size_bytes": 1354,
+      "description": "",
+      "purpose": "Provides project documentation, including an overview of features, installation instructions, and usage details for the git-sandbox-cli."
+    },
+    "tsconfig.json": {
+      "type": "non-python",
+      "extension": ".json",
+      "size_bytes": 287,
+      "description": "",
+      "purpose": "Configures the TypeScript compiler settings, specifying the target ECMAScript version, module system, input/output directories, and strict typing rules."
+    },
+    "src/index.ts": {
+      "type": "non-python",
+      "extension": ".ts",
+      "size_bytes": 2413,
+      "description": "",
+      "purpose": "Serves as the main executable script that verifies the Git environment, creates a temporary worktree, spawns an interactive shell, and cleans up resources upon exit."
+    }
+  }
+}
